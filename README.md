@@ -8,7 +8,7 @@ AnySearch 本质是一个 HTTP JSON-RPC 2.0 服务（`https://api.anysearch.com/
 
 ```bash
 # 从 npm
-pi install npm:pi-anysearch
+pi install npm:@wizardwu/pi-anysearch
 
 # 或从 GitHub
 pi install git:github.com/FreeWizardWu/pi-anysearch@v1

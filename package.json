@@ -1,5 +1,5 @@
 {
-  "name": "@freewizardwu/pi-anysearch",
+  "name": "@wizardwu/pi-anysearch",
   "version": "1.0.0",
   "description": "AnySearch 实时搜索 —— 内置为 Pi 原生工具（web 搜索 + 垂直域搜索 + 内容提取）。",
   "keywords": ["pi-package", "pi-extension", "search", "anysearch", "web-search", "agent-search"],
