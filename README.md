@@ -11,7 +11,7 @@ AnySearch 本质是一个 HTTP JSON-RPC 2.0 服务（`https://api.anysearch.com/
 pi install npm:@wizardwu/pi-anysearch
 
 # 或从 GitHub
-pi install git:github.com/FreeWizardWu/pi-anysearch@v1
+pi install git:github.com/DaWuWizard/pi-anysearch@v1
 ```
 
 重启 Pi 后生效（扩展在会话启动时加载）。

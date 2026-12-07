@@ -5,13 +5,13 @@
   "keywords": ["pi-package", "pi-extension", "search", "anysearch", "web-search", "agent-search"],
   "license": "MIT",
   "type": "module",
-  "homepage": "https://github.com/FreeWizardWu/pi-anysearch",
+  "homepage": "https://github.com/DaWuWizard/pi-anysearch",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FreeWizardWu/pi-anysearch.git"
+    "url": "git+https://github.com/DaWuWizard/pi-anysearch.git"
   },
   "bugs": {
-    "url": "https://github.com/FreeWizardWu/pi-anysearch/issues"
+    "url": "https://github.com/DaWuWizard/pi-anysearch/issues"
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*",
